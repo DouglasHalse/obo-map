@@ -10318,5 +10318,10 @@
     "lat": 59.2884223,
     "lon": 15.1948443,
     "precise": true
+  },
+  "Björkrisvägen 29  K, Örebro, Sweden": {
+    "lat": 59.2403999,
+    "lon": 15.2400826,
+    "precise": true
   }
 }
