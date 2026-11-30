@@ -4990,9 +4990,9 @@
     "precise": true
   },
   "Idrottsvägen 1, Örebro, Sweden": {
-    "lat": 59.26779000000001,
-    "lon": 15.198209,
-    "precise": false
+    "lat": 59.2665762,
+    "lon": 15.1897377,
+    "precise": true
   },
   "Örnsköldsgatan 39, Örebro, Sweden": {
     "lat": 59.2825808,
@@ -10322,6 +10322,51 @@
   "Björkrisvägen 29  K, Örebro, Sweden": {
     "lat": 59.2403999,
     "lon": 15.2400826,
+    "precise": true
+  },
+  "Varbergagatan 190, Örebro, Sweden": {
+    "lat": 59.2900192,
+    "lon": 15.1714523,
+    "precise": true
+  },
+  "Lyrikgatan 20  D, Örebro, Sweden": {
+    "lat": 59.2983656,
+    "lon": 15.1807664,
+    "precise": true
+  },
+  "Västra Vintergatan 39, Örebro, Sweden": {
+    "lat": 59.2703899,
+    "lon": 15.1829098,
+    "precise": true
+  },
+  "Studentgatan 24    0204 , Örebro, Sweden": {
+    "lat": 59.251989,
+    "lon": 15.2459953,
+    "precise": true
+  },
+  "Studentgatan 20    0209 , Örebro, Sweden": {
+    "lat": 59.2522392,
+    "lon": 15.2451003,
+    "precise": true
+  },
+  "Rudbecksgatan 38 A  510, Örebro, Sweden": {
+    "lat": 59.26504,
+    "lon": 15.2338929,
+    "precise": false
+  },
+  "Rudbecksgatan 38 A 805, Örebro, Sweden": {
+    "lat": 59.26504,
+    "lon": 15.2338929,
+    "precise": false
+  },
+  "Krukmakaregatan 35, Örebro, Sweden": {
+    "lat": 59.2870306,
+    "lon": 15.2293434,
+    "precise": true
+  },
+  "Krukmakaregatan 23, Örebro, Sweden": {
+    "lat": 59.2875566,
+    "lon": 15.2293795,
     "precise": true
   }
 }
