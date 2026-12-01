@@ -10355,9 +10355,9 @@
     "precise": false
   },
   "Rudbecksgatan 38 A 805, Örebro, Sweden": {
-    "lat": 59.26504,
-    "lon": 15.2338929,
-    "precise": false
+    "lat": 59.2679915875,
+    "lon": 15.215900812500001,
+    "precise": true
   },
   "Krukmakaregatan 35, Örebro, Sweden": {
     "lat": 59.2870306,
@@ -10367,6 +10367,41 @@
   "Krukmakaregatan 23, Örebro, Sweden": {
     "lat": 59.2875566,
     "lon": 15.2293795,
+    "precise": true
+  },
+  "Varbergagatan 192, Örebro, Sweden": {
+    "lat": 59.2900289,
+    "lon": 15.171231,
+    "precise": true
+  },
+  "Visgatan 18  C , Örebro, Sweden": {
+    "lat": 59.2971717,
+    "lon": 15.1812966,
+    "precise": true
+  },
+  "Hjalmar Bergmans Väg 76 , Örebro, Sweden": {
+    "lat": 59.2884223,
+    "lon": 15.1948443,
+    "precise": true
+  },
+  "Skäpplandsgatan 11, Örebro, Sweden": {
+    "lat": 59.2741026,
+    "lon": 15.1706299,
+    "precise": true
+  },
+  "Skäpplandsgatan 19, Örebro, Sweden": {
+    "lat": 59.2737868,
+    "lon": 15.1682725,
+    "precise": true
+  },
+  "Apelvägen 83, Örebro, Sweden": {
+    "lat": 59.2837494,
+    "lon": 15.1909108,
+    "precise": true
+  },
+  "Restalundsvägen 30, Örebro, Sweden": {
+    "lat": 59.2652192,
+    "lon": 15.2241858,
     "precise": true
   }
 }
