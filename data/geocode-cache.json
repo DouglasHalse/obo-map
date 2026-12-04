@@ -10463,5 +10463,65 @@
     "lat": 59.2699359,
     "lon": 15.2249554,
     "precise": true
+  },
+  "Versgatan 8  C, Örebro, Sweden": {
+    "lat": 59.3039839,
+    "lon": 15.1893335,
+    "precise": true
+  },
+  "Spannlandsgatan 44  B, Örebro, Sweden": {
+    "lat": 59.2711747,
+    "lon": 15.1679278,
+    "precise": true
+  },
+  "Spannlandsgatan 21 B, Örebro, Sweden": {
+    "lat": 59.2711747,
+    "lon": 15.1679278,
+    "precise": true
+  },
+  "Varbergagatan 92 , Örebro, Sweden": {
+    "lat": 59.2896139,
+    "lon": 15.1746048,
+    "precise": true
+  },
+  "Örnsköldsgatan 151 , Örebro, Sweden": {
+    "lat": 59.2819934,
+    "lon": 15.183342,
+    "precise": true
+  },
+  "Krukmakaregatan 29 , Örebro, Sweden": {
+    "lat": 59.2871004,
+    "lon": 15.2300644,
+    "precise": true
+  },
+  "Tallrisvägen 41  L, Örebro, Sweden": {
+    "lat": 59.2353066,
+    "lon": 15.2411915,
+    "precise": true
+  },
+  "Granrisvägen 16  J, Örebro, Sweden": {
+    "lat": 59.2377266,
+    "lon": 15.2391647,
+    "precise": true
+  },
+  "Hjalmar Bergmans Väg 16 , Örebro, Sweden": {
+    "lat": 59.2886926,
+    "lon": 15.2005406,
+    "precise": true
+  },
+  "Hjalmar Bergmans Väg 64 , Örebro, Sweden": {
+    "lat": 59.2884223,
+    "lon": 15.1948443,
+    "precise": true
+  },
+  "Västra Vintergatan 142 , Örebro, Sweden": {
+    "lat": 59.2720788,
+    "lon": 15.1859958,
+    "precise": true
+  },
+  "Björkrisvägen 31, Örebro, Sweden": {
+    "lat": 59.2403999,
+    "lon": 15.2400826,
+    "precise": true
   }
 }
