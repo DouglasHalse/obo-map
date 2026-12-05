@@ -10523,5 +10523,35 @@
     "lat": 59.2403999,
     "lon": 15.2400826,
     "precise": true
+  },
+  "Varbergagatan 26 , Örebro, Sweden": {
+    "lat": 59.2896139,
+    "lon": 15.1746048,
+    "precise": true
+  },
+  "Strofgatan 5  C, Örebro, Sweden": {
+    "lat": 59.3036016,
+    "lon": 15.1838154,
+    "precise": true
+  },
+  "Versgatan 8  A , Örebro, Sweden": {
+    "lat": 59.3039839,
+    "lon": 15.1893335,
+    "precise": true
+  },
+  "Prosagatan 4  D , Örebro, Sweden": {
+    "lat": 59.3019551,
+    "lon": 15.1926395,
+    "precise": true
+  },
+  "Honolulugatan 8, Örebro, Sweden": {
+    "lat": 59.2788327,
+    "lon": 15.2239603,
+    "precise": true
+  },
+  "Karlslundsgatan 23 D, Örebro, Sweden": {
+    "lat": 59.2746251,
+    "lon": 15.1367778,
+    "precise": true
   }
 }
