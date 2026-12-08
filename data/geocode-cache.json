@@ -10583,5 +10583,65 @@
     "lat": 59.1604051,
     "lon": 15.5278517,
     "precise": true
+  },
+  "Granrisvägen 5  C, Örebro, Sweden": {
+    "lat": 59.2381852,
+    "lon": 15.2366937,
+    "precise": true
+  },
+  "Granrisvägen 15  J, Örebro, Sweden": {
+    "lat": 59.2377083,
+    "lon": 15.2389431,
+    "precise": true
+  },
+  "Lyckevägen 10 , Örebro, Sweden": {
+    "lat": 59.1604051,
+    "lon": 15.5278517,
+    "precise": true
+  },
+  "Björkrisvägen 37  G, Örebro, Sweden": {
+    "lat": 59.2403999,
+    "lon": 15.2400826,
+    "precise": true
+  },
+  "Hemmansvägen 72 , Örebro, Sweden": {
+    "lat": 59.2574226,
+    "lon": 15.2329254,
+    "precise": true
+  },
+  "Författargatan 9  C , Örebro, Sweden": {
+    "lat": 59.2959475,
+    "lon": 15.1942229,
+    "precise": true
+  },
+  "Strofgatan 9  C , Örebro, Sweden": {
+    "lat": 59.3036016,
+    "lon": 15.1838154,
+    "precise": true
+  },
+  "Hjalmar Bergmans Väg 106 , Örebro, Sweden": {
+    "lat": 59.2884223,
+    "lon": 15.1948443,
+    "precise": true
+  },
+  "Granrisvägen 26  D, Örebro, Sweden": {
+    "lat": 59.2373317,
+    "lon": 15.2421967,
+    "precise": true
+  },
+  "Varbergagatan 206, Örebro, Sweden": {
+    "lat": 59.2900969,
+    "lon": 15.1696819,
+    "precise": true
+  },
+  "Änggatan 20  A, Örebro, Sweden": {
+    "lat": 59.2672847,
+    "lon": 15.2077239,
+    "precise": false
+  },
+  "Apelvägen 119 , Örebro, Sweden": {
+    "lat": 59.2837494,
+    "lon": 15.1909108,
+    "precise": true
   }
 }
