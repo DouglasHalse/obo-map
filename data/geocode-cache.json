@@ -10350,9 +10350,9 @@
     "precise": true
   },
   "Rudbecksgatan 38 A  510, Örebro, Sweden": {
-    "lat": 59.26504,
-    "lon": 15.2338929,
-    "precise": false
+    "lat": 59.2679915875,
+    "lon": 15.215900812500001,
+    "precise": true
   },
   "Rudbecksgatan 38 A 805, Örebro, Sweden": {
     "lat": 59.2679915875,
@@ -10642,6 +10642,66 @@
   "Apelvägen 119 , Örebro, Sweden": {
     "lat": 59.2837494,
     "lon": 15.1909108,
+    "precise": true
+  },
+  "Krönikegatan 7 C, Örebro, Sweden": {
+    "lat": 59.2999396,
+    "lon": 15.1796818,
+    "precise": true
+  },
+  "Restalundsvägen 24 , Örebro, Sweden": {
+    "lat": 59.2650667,
+    "lon": 15.2232967,
+    "precise": true
+  },
+  "Krönikegatan 26  C , Örebro, Sweden": {
+    "lat": 59.299881,
+    "lon": 15.182449,
+    "precise": true
+  },
+  "Ringvägen 1, Örebro, Sweden": {
+    "lat": 59.3176534,
+    "lon": 15.3984652,
+    "precise": true
+  },
+  "Örnsköldsgatan 129 , Örebro, Sweden": {
+    "lat": 59.282620944827585,
+    "lon": 15.184453996551724,
+    "precise": true
+  },
+  "Idrottsvägen 16 , Örebro, Sweden": {
+    "lat": 59.2672789,
+    "lon": 15.1930178,
+    "precise": true
+  },
+  "Västra Vintergatan 134 , Örebro, Sweden": {
+    "lat": 59.2716919,
+    "lon": 15.1854925,
+    "precise": true
+  },
+  "Versgatan 2  B, Örebro, Sweden": {
+    "lat": 59.3039839,
+    "lon": 15.1893335,
+    "precise": true
+  },
+  "Författargatan 18 B, Örebro, Sweden": {
+    "lat": 59.2959475,
+    "lon": 15.1942229,
+    "precise": true
+  },
+  "Berggatan 18 , Örebro, Sweden": {
+    "lat": 59.280344,
+    "lon": 15.224019,
+    "precise": true
+  },
+  "Majorsgatan 4, Örebro, Sweden": {
+    "lat": 59.287031,
+    "lon": 15.236474,
+    "precise": true
+  },
+  "Rudbecksgatan 38 A 604 , Örebro, Sweden": {
+    "lat": 59.2679915875,
+    "lon": 15.215900812500001,
     "precise": true
   }
 }
