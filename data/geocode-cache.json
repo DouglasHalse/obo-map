@@ -10055,9 +10055,9 @@
     "precise": false
   },
   "Rudbecksgatan 38 A  301 , Örebro, Sweden": {
-    "lat": 59.26504,
-    "lon": 15.2338929,
-    "precise": false
+    "lat": 59.2679915875,
+    "lon": 15.215900812500001,
+    "precise": true
   },
   "Restalundsvägen 34, Örebro, Sweden": {
     "lat": 59.2651717,
@@ -10225,9 +10225,9 @@
     "precise": true
   },
   "Rudbecksgatan 38 A 606 , Örebro, Sweden": {
-    "lat": 59.26504,
-    "lon": 15.2338929,
-    "precise": false
+    "lat": 59.2679915875,
+    "lon": 15.215900812500001,
+    "precise": true
   },
   "Västra Vintergatan 148 , Örebro, Sweden": {
     "lat": 59.2725823,
@@ -10702,6 +10702,61 @@
   "Rudbecksgatan 38 A 604 , Örebro, Sweden": {
     "lat": 59.2679915875,
     "lon": 15.215900812500001,
+    "precise": true
+  },
+  "Båtyxvägen 28 , Örebro, Sweden": {
+    "lat": 59.2511935,
+    "lon": 15.1729988,
+    "precise": true
+  },
+  "Skaldegatan 26  B , Örebro, Sweden": {
+    "lat": 59.3006252,
+    "lon": 15.193155,
+    "precise": true
+  },
+  "Metallvägen 34 , Örebro, Sweden": {
+    "lat": 59.199098,
+    "lon": 15.156132,
+    "precise": true
+  },
+  "Apelvägen 103, Örebro, Sweden": {
+    "lat": 59.2837494,
+    "lon": 15.1909108,
+    "precise": true
+  },
+  "Författargatan 7  F, Örebro, Sweden": {
+    "lat": 59.2959475,
+    "lon": 15.1942229,
+    "precise": true
+  },
+  "Vivallaringen 18  B , Örebro, Sweden": {
+    "lat": 59.2945896,
+    "lon": 15.1902728,
+    "precise": true
+  },
+  "Tallrisvägen 34  F, Örebro, Sweden": {
+    "lat": 59.2356408,
+    "lon": 15.245207,
+    "precise": true
+  },
+  "Versgatan 4  A , Örebro, Sweden": {
+    "lat": 59.3039839,
+    "lon": 15.1893335,
+    "precise": true
+  },
+  "Skäpplandsgatan 7 , Örebro, Sweden": {
+    "lat": 59.273521,
+    "lon": 15.1711259,
+    "precise": true
+  },
+  "Lindhultsvägen 3 , Örebro, Sweden": {
+    "lat": 59.2398599,
+    "lon": 15.1614621,
+    "precise": true
+  },
+  "Bergslagsgatan 11, Örebro, Sweden": {
+    "lat": 59.2862668,
+    "lon": 15.2230182,
     "precise": true
   }
 }
