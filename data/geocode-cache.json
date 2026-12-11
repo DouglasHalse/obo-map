@@ -10758,5 +10758,100 @@
     "lat": 59.2862668,
     "lon": 15.2230182,
     "precise": true
+  },
+  "Drakenbergsgatan 6 , Örebro, Sweden": {
+    "lat": 59.2596479,
+    "lon": 15.2393226,
+    "precise": true
+  },
+  "Drakenbergsgatan 11 , Örebro, Sweden": {
+    "lat": 59.2590508,
+    "lon": 15.2375366,
+    "precise": true
+  },
+  "Drakenbergsgatan 73 , Örebro, Sweden": {
+    "lat": 59.2582201,
+    "lon": 15.2348976,
+    "precise": true
+  },
+  "Restalundsvägen 47 , Örebro, Sweden": {
+    "lat": 59.264717088235294,
+    "lon": 15.222456229411765,
+    "precise": true
+  },
+  "Restalundsvägen 36 , Örebro, Sweden": {
+    "lat": 59.2652721,
+    "lon": 15.2245518,
+    "precise": true
+  },
+  "Restalundsvägen 41 , Örebro, Sweden": {
+    "lat": 59.264865694117645,
+    "lon": 15.223053864705882,
+    "precise": true
+  },
+  "Peppargatan 20 , Örebro, Sweden": {
+    "lat": 59.2542961,
+    "lon": 15.2157812,
+    "precise": true
+  },
+  "Hemmansvägen 50 , Örebro, Sweden": {
+    "lat": 59.2574323,
+    "lon": 15.2316033,
+    "precise": true
+  },
+  "Drakenbergsgatan 26 , Örebro, Sweden": {
+    "lat": 59.2606196,
+    "lon": 15.2381434,
+    "precise": true
+  },
+  "Varbergagatan 118 , Örebro, Sweden": {
+    "lat": 59.283983,
+    "lon": 15.181547,
+    "precise": true
+  },
+  "Lertagsgatan 33 , Örebro, Sweden": {
+    "lat": 59.2799018,
+    "lon": 15.1888574,
+    "precise": true
+  },
+  "Hjortstorpsvägen 4 , Örebro, Sweden": {
+    "lat": 59.284268,
+    "lon": 15.232547,
+    "precise": true
+  },
+  "Örnsköldsgatan 17 , Örebro, Sweden": {
+    "lat": 59.282129,
+    "lon": 15.1903763,
+    "precise": true
+  },
+  "Strofgatan 7  B , Örebro, Sweden": {
+    "lat": 59.303663,
+    "lon": 15.184705,
+    "precise": true
+  },
+  "Varbergagatan 119 , Örebro, Sweden": {
+    "lat": 59.283983,
+    "lon": 15.181547,
+    "precise": true
+  },
+  "Metallvägen 34, Örebro, Sweden": {
+    "lat": 59.199098,
+    "lon": 15.156132,
+    "precise": true
+  },
+  "Berggatan 18, Örebro, Sweden": {
+    "lat": 59.280344,
+    "lon": 15.224019,
+    "precise": true
+  },
+  "Varbergagatan 178, Örebro, Sweden": {
+    "lat": 59.288430788,
+    "lon": 15.171258224,
+    "precise": true
+  },
+  "Rudbecksgatan 38 A 601, Örebro, Sweden": {
+    "lat": 59.2679915875,
+    "lon": 15.215900812500001,
+    "precise": true
   }
 }
