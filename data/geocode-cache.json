@@ -10853,5 +10853,10 @@
     "lat": 59.2679915875,
     "lon": 15.215900812500001,
     "precise": true
+  },
+  "Balladgatan 22  A , Örebro, Sweden": {
+    "lat": 59.3017424,
+    "lon": 15.1789089,
+    "precise": true
   }
 }
