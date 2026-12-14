@@ -9135,9 +9135,9 @@
     "precise": true
   },
   "Rudbecksgatan 38 A  507 , Örebro, Sweden": {
-    "lat": 59.26504,
-    "lon": 15.2338929,
-    "precise": false
+    "lat": 59.2679915875,
+    "lon": 15.215900812500001,
+    "precise": true
   },
   "Åstadalsvägen 3  A    0423 , Örebro, Sweden": {
     "lat": 59.2453601,
@@ -10450,9 +10450,9 @@
     "precise": true
   },
   "Rudbecksgatan 38 A 711, Örebro, Sweden": {
-    "lat": 59.26504,
-    "lon": 15.2338929,
-    "precise": false
+    "lat": 59.2679915875,
+    "lon": 15.215900812500001,
+    "precise": true
   },
   "Lars Wivallius väg 23 , Örebro, Sweden": {
     "lat": 59.2922088,
@@ -10857,6 +10857,96 @@
   "Balladgatan 22  A , Örebro, Sweden": {
     "lat": 59.3017424,
     "lon": 15.1789089,
+    "precise": true
+  },
+  "Höglundagatan 44 , Örebro, Sweden": {
+    "lat": 59.2877221,
+    "lon": 15.2322501,
+    "precise": true
+  },
+  "Varbergagatan 42 , Örebro, Sweden": {
+    "lat": 59.283983,
+    "lon": 15.181547,
+    "precise": true
+  },
+  "Tornfalkgatan 156 , Örebro, Sweden": {
+    "lat": 59.2786657,
+    "lon": 15.1751726,
+    "precise": true
+  },
+  "Wallinvägen 3  L, Örebro, Sweden": {
+    "lat": 59.213072,
+    "lon": 15.494875,
+    "precise": true
+  },
+  "Norrgatan 22 , Örebro, Sweden": {
+    "lat": 59.278542,
+    "lon": 15.206675,
+    "precise": true
+  },
+  "Fatbursgatan 15 , Örebro, Sweden": {
+    "lat": 59.255275025,
+    "lon": 15.2069906375,
+    "precise": true
+  },
+  "Varbergagatan 181, Örebro, Sweden": {
+    "lat": 59.2899755,
+    "lon": 15.1724481,
+    "precise": true
+  },
+  "Varbergagatan 190 , Örebro, Sweden": {
+    "lat": 59.2900192,
+    "lon": 15.1714523,
+    "precise": true
+  },
+  "Restalundsvägen 36, Örebro, Sweden": {
+    "lat": 59.2652721,
+    "lon": 15.2245518,
+    "precise": true
+  },
+  "Restalundsvägen 41, Örebro, Sweden": {
+    "lat": 59.264865694117645,
+    "lon": 15.223053864705882,
+    "precise": true
+  },
+  "Varbergagatan 118, Örebro, Sweden": {
+    "lat": 59.283983,
+    "lon": 15.181547,
+    "precise": true
+  },
+  "Lertagsgatan 33, Örebro, Sweden": {
+    "lat": 59.2799018,
+    "lon": 15.1888574,
+    "precise": true
+  },
+  "Örnsköldsgatan 17, Örebro, Sweden": {
+    "lat": 59.282129,
+    "lon": 15.1903763,
+    "precise": true
+  },
+  "Västra Vintergatan 21, Örebro, Sweden": {
+    "lat": 59.2702749,
+    "lon": 15.1854446,
+    "precise": true
+  },
+  "Tornfalkgatan 1, Örebro, Sweden": {
+    "lat": 59.2786657,
+    "lon": 15.1751726,
+    "precise": true
+  },
+  "Åstadalsvägen 3  B    0204 , Örebro, Sweden": {
+    "lat": 59.2519271,
+    "lon": 15.2436247,
+    "precise": true
+  },
+  "Sigillgatan 11, Örebro, Sweden": {
+    "lat": 59.2854976,
+    "lon": 15.1444892,
+    "precise": true
+  },
+  "Ullavigatan 23, Örebro, Sweden": {
+    "lat": 59.2824947,
+    "lon": 15.2057947,
     "precise": true
   }
 }
