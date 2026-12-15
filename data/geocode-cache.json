@@ -10948,5 +10948,40 @@
     "lat": 59.2824947,
     "lon": 15.2057947,
     "precise": true
+  },
+  "Tybblegatan 54 , Örebro, Sweden": {
+    "lat": 59.2566219,
+    "lon": 15.2402073,
+    "precise": true
+  },
+  "Strofgatan 13  C , Örebro, Sweden": {
+    "lat": 59.303663,
+    "lon": 15.184705,
+    "precise": true
+  },
+  "Varbergagatan 228 , Örebro, Sweden": {
+    "lat": 59.2902065,
+    "lon": 15.1674673,
+    "precise": true
+  },
+  "Västra Vintergatan 112 , Örebro, Sweden": {
+    "lat": 59.2705082,
+    "lon": 15.1867712,
+    "precise": true
+  },
+  "Varbergagatan 25 , Örebro, Sweden": {
+    "lat": 59.283983,
+    "lon": 15.181547,
+    "precise": true
+  },
+  "Fatbursgatan 15, Örebro, Sweden": {
+    "lat": 59.255275025,
+    "lon": 15.2069906375,
+    "precise": true
+  },
+  "Loggatan 5, Örebro, Sweden": {
+    "lat": 59.2544122,
+    "lon": 15.202063,
+    "precise": true
   }
 }
