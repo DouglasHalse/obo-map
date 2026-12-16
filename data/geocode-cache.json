@@ -10983,5 +10983,50 @@
     "lat": 59.2544122,
     "lon": 15.202063,
     "precise": true
+  },
+  "Björkrisvägen 23  D, Örebro, Sweden": {
+    "lat": 59.239932,
+    "lon": 15.235268,
+    "precise": true
+  },
+  "Björkrisvägen 29  J, Örebro, Sweden": {
+    "lat": 59.2403999,
+    "lon": 15.2400826,
+    "precise": true
+  },
+  "Versgatan 26  B , Örebro, Sweden": {
+    "lat": 59.3039839,
+    "lon": 15.1893335,
+    "precise": true
+  },
+  "Tybblegatan 54, Örebro, Sweden": {
+    "lat": 59.2566219,
+    "lon": 15.2402073,
+    "precise": true
+  },
+  "Varbergagatan 228, Örebro, Sweden": {
+    "lat": 59.2902065,
+    "lon": 15.1674673,
+    "precise": true
+  },
+  "Norrgatan 22, Örebro, Sweden": {
+    "lat": 59.278542,
+    "lon": 15.206675,
+    "precise": true
+  },
+  "Åstadalsvägen 3  A    0413 , Örebro, Sweden": {
+    "lat": 59.253178,
+    "lon": 15.242607,
+    "precise": true
+  },
+  "Åstadalsvägen 3  F    0201 , Örebro, Sweden": {
+    "lat": 59.2519271,
+    "lon": 15.2436247,
+    "precise": true
+  },
+  "Oskarstorget 5, Örebro, Sweden": {
+    "lat": 59.2697825,
+    "lon": 15.2255621,
+    "precise": true
   }
 }
