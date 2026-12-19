@@ -11073,5 +11073,40 @@
     "lat": 59.2862668,
     "lon": 15.2230182,
     "precise": true
+  },
+  "Varbergagatan 121 , Örebro, Sweden": {
+    "lat": 59.283983,
+    "lon": 15.181547,
+    "precise": true
+  },
+  "Höglundagatan 40 , Örebro, Sweden": {
+    "lat": 59.2874676,
+    "lon": 15.2323445,
+    "precise": true
+  },
+  "Drakenbergsgatan 33, Örebro, Sweden": {
+    "lat": 59.2585319,
+    "lon": 15.236952,
+    "precise": true
+  },
+  "Åbylundsgatan 2  F , Örebro, Sweden": {
+    "lat": 59.2679618,
+    "lon": 15.1926057,
+    "precise": true
+  },
+  "Varbergagatan 64, Örebro, Sweden": {
+    "lat": 59.283983,
+    "lon": 15.181547,
+    "precise": true
+  },
+  "Hjalmar Bergmans Väg 20 , Örebro, Sweden": {
+    "lat": 59.2886886,
+    "lon": 15.2007161,
+    "precise": true
+  },
+  "Hjalmar Bergmans Väg 26, Örebro, Sweden": {
+    "lat": 59.288672,
+    "lon": 15.2009778,
+    "precise": true
   }
 }
