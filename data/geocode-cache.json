@@ -11108,5 +11108,10 @@
     "lat": 59.288672,
     "lon": 15.2009778,
     "precise": true
+  },
+  "Lavendelvägen 63, Örebro, Sweden": {
+    "lat": 59.2525646,
+    "lon": 15.2279263,
+    "precise": true
   }
 }
