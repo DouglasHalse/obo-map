@@ -11113,5 +11113,25 @@
     "lat": 59.2525646,
     "lon": 15.2279263,
     "precise": true
+  },
+  "Tybblegatan 20 , Örebro, Sweden": {
+    "lat": 59.2577344,
+    "lon": 15.239456,
+    "precise": true
+  },
+  "Tybblegatan 52 , Örebro, Sweden": {
+    "lat": 59.2567256,
+    "lon": 15.2405762,
+    "precise": true
+  },
+  "Ekängsgatan 25 , Örebro, Sweden": {
+    "lat": 59.2638556,
+    "lon": 15.2066702,
+    "precise": true
+  },
+  "Strofgatan 11  A , Örebro, Sweden": {
+    "lat": 59.3036016,
+    "lon": 15.1838154,
+    "precise": true
   }
 }
