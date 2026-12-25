@@ -11133,5 +11133,10 @@
     "lat": 59.3036016,
     "lon": 15.1838154,
     "precise": true
+  },
+  "Metallvägen 22, Örebro, Sweden": {
+    "lat": 59.199098,
+    "lon": 15.156132,
+    "precise": true
   }
 }
