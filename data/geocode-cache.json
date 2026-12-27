@@ -11138,5 +11138,10 @@
     "lat": 59.199098,
     "lon": 15.156132,
     "precise": true
+  },
+  "Varbergagatan 197, Örebro, Sweden": {
+    "lat": 59.2900532,
+    "lon": 15.1706778,
+    "precise": true
   }
 }
