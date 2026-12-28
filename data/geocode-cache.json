@@ -11143,5 +11143,10 @@
     "lat": 59.2900532,
     "lon": 15.1706778,
     "precise": true
+  },
+  "Granrisvägen 9  H, Örebro, Sweden": {
+    "lat": 59.2384758,
+    "lon": 15.23739885,
+    "precise": true
   }
 }
