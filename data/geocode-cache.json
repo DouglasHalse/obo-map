@@ -11148,5 +11148,50 @@
     "lat": 59.2384758,
     "lon": 15.23739885,
     "precise": true
+  },
+  "Halltorpsvägen 14, Örebro, Sweden": {
+    "lat": 59.2405107,
+    "lon": 15.1875655,
+    "precise": true
+  },
+  "Lertagsgatan 5 , Örebro, Sweden": {
+    "lat": 59.280779,
+    "lon": 15.1905628,
+    "precise": true
+  },
+  "Idrottsvägen 16, Örebro, Sweden": {
+    "lat": 59.2672789,
+    "lon": 15.1930178,
+    "precise": true
+  },
+  "Åstadalsvägen 3  D    0302 , Örebro, Sweden": {
+    "lat": 59.2519271,
+    "lon": 15.2436247,
+    "precise": true
+  },
+  "Posthornsgatan 3, Örebro, Sweden": {
+    "lat": 59.2842881,
+    "lon": 15.1465613,
+    "precise": true
+  },
+  "Sigillgatan 24, Örebro, Sweden": {
+    "lat": 59.2866211,
+    "lon": 15.1459339,
+    "precise": true
+  },
+  "Hagmarksgatan 37, Örebro, Sweden": {
+    "lat": 59.2646253,
+    "lon": 15.2351264,
+    "precise": true
+  },
+  "Tallrisvägen 29, Örebro, Sweden": {
+    "lat": 59.2354958,
+    "lon": 15.2434651,
+    "precise": true
+  },
+  "Tengvallsgatan 64, Örebro, Sweden": {
+    "lat": 59.2764619,
+    "lon": 15.1836365,
+    "precise": true
   }
 }
