@@ -11193,5 +11193,45 @@
     "lat": 59.2764619,
     "lon": 15.1836365,
     "precise": true
+  },
+  "Höglundagatan 50 , Örebro, Sweden": {
+    "lat": 59.2879853,
+    "lon": 15.2325002,
+    "precise": true
+  },
+  "Höglundagatan 54 , Örebro, Sweden": {
+    "lat": 59.2882557,
+    "lon": 15.2323999,
+    "precise": true
+  },
+  "Granrisvägen 34  F, Örebro, Sweden": {
+    "lat": 59.23748214285715,
+    "lon": 15.244043342857143,
+    "precise": true
+  },
+  "Västra Vintergatan 134, Örebro, Sweden": {
+    "lat": 59.2716919,
+    "lon": 15.1854925,
+    "precise": true
+  },
+  "Lyrikgatan 13  B, Örebro, Sweden": {
+    "lat": 59.2983656,
+    "lon": 15.1807664,
+    "precise": true
+  },
+  "Åstadalsvägen 9    0405 , Örebro, Sweden": {
+    "lat": 59.251428,
+    "lon": 15.242576,
+    "precise": true
+  },
+  "Skolgatan 8, Örebro, Sweden": {
+    "lat": 59.276221,
+    "lon": 15.2199673,
+    "precise": true
+  },
+  "Drakenbergsgatan 10, Örebro, Sweden": {
+    "lat": 59.2596706,
+    "lon": 15.2386081,
+    "precise": true
   }
 }
