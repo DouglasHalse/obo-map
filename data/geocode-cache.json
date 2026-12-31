@@ -11233,5 +11233,25 @@
     "lat": 59.2596706,
     "lon": 15.2386081,
     "precise": true
+  },
+  "Örnsköldsgatan 127 , Örebro, Sweden": {
+    "lat": 59.282634727586206,
+    "lon": 15.184538851724138,
+    "precise": true
+  },
+  "Lertagsgatan 5, Örebro, Sweden": {
+    "lat": 59.280779,
+    "lon": 15.1905628,
+    "precise": true
+  },
+  "Kasten Ottergatan 12, Örebro, Sweden": {
+    "lat": 59.2683491,
+    "lon": 15.2254806,
+    "precise": true
+  },
+  "Ullavigatan 21  B, Örebro, Sweden": {
+    "lat": 59.2812451,
+    "lon": 15.1985902,
+    "precise": true
   }
 }
